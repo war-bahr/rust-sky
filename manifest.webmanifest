@@ -1,0 +1,17 @@
+{
+  "name": "Rust Sky",
+  "short_name": "Rust Sky",
+  "description": "Post-apocalyptic 3D dogfighting, flight simulator, and wreck-looting game.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1a110b",
+  "theme_color": "#d96b27",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
