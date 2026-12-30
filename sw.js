@@ -1,10 +1,10 @@
 /* Rust Sky offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'rust-sky-v1-3-0';
+const CACHE = 'rust-sky-v2-0-0';
 const ASSETS = [
   "./",
   "./assets/fuma-256-DAfnRia4.webp",
-  "./assets/index-BB0fAVrV.css",
-  "./assets/index-BDZ3amyC.js",
+  "./assets/index-HFwQbr0d.css",
+  "./assets/index-S04_djOB.js",
   "./favicon.svg",
   "./index.html",
   "./manifest.webmanifest"
